@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — Ora: Bible &amp; Prayer</title>
+<meta name="description" content="Privacy Policy for Ora: Bible & Prayer, a Catholic Scripture and prayer companion for iOS." />
+<meta name="robots" content="index, follow" />
+<style>
+  :root {
+    --ink: #26262e;
+    --muted: #5d5d69;
+    --faint: #8a8a94;
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --line: #e7e3da;
+    --blue: #34456f;      /* quiet marian/slate blue for links & accents */
+    --blue-soft: #eef1f7;
+    --gold: #b0893c;      /* muted liturgical gold, used only as a hairline */
+    --todo-bg: #fff6e0;
+    --todo-border: #e6c877;
+    --radius: 10px;
+    --maxw: 46rem;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 6rem;
+  }
+
+  /* ---- Masthead ---- */
+  header.masthead { margin-bottom: 3rem; }
+
+  .eyebrow {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--gold);
+    margin: 0 0 0.9rem;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.9rem);
+    line-height: 1.12;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.6rem;
+  }
+
+  h1 .app { color: var(--blue); }
+
+  .rule {
+    width: 3.5rem;
+    height: 2px;
+    background: var(--gold);
+    border: 0;
+    margin: 1.4rem 0 1.4rem;
+  }
+
+  .dateline {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .dateline strong { color: var(--ink); font-weight: 600; }
+
+  .lede {
+    font-size: 1.12rem;
+    color: var(--muted);
+    margin: 1.6rem 0 0;
+  }
+
+  /* ---- Table of contents ---- */
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.4rem 1.6rem;
+    margin: 2.8rem 0 3.5rem;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  nav.toc h2 {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--faint);
+    margin: 0 0 0.9rem;
+  }
+  nav.toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: toc;
+    columns: 2;
+    column-gap: 2rem;
+  }
+  nav.toc li {
+    counter-increment: toc;
+    font-size: 0.94rem;
+    line-height: 1.5;
+    margin: 0 0 0.45rem;
+    break-inside: avoid;
+  }
+  nav.toc li::before {
+    content: counter(toc, decimal-leading-zero);
+    color: var(--gold);
+    font-weight: 600;
+    margin-right: 0.55rem;
+    font-variant-numeric: tabular-nums;
+  }
+  nav.toc a { color: var(--ink); text-decoration: none; }
+  nav.toc a:hover { color: var(--blue); text-decoration: underline; }
+
+  /* ---- Sections ---- */
+  section { margin: 0 0 2.8rem; scroll-margin-top: 1.5rem; }
+
+  h2.section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.4rem;
+    padding-top: 0.6rem;
+  }
+  .section-num {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+    display: block;
+    margin-bottom: 0.35rem;
+  }
+
+  h3 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    margin: 1.8rem 0 0.4rem;
+  }
+
+  p { margin: 0 0 1rem; }
+
+  a { color: var(--blue); text-underline-offset: 2px; }
+  a:hover { text-decoration: underline; }
+
+  ul, ol.body-list { margin: 0 0 1.2rem; padding-left: 1.3rem; }
+  li { margin: 0 0 0.55rem; }
+
+  strong { font-weight: 700; }
+
+  .callout {
+    background: var(--blue-soft);
+    border-left: 3px solid var(--blue);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.2rem;
+    margin: 1.4rem 0;
+    font-size: 0.98rem;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+
+  /* editable placeholders — remove the styling once filled in */
+  .todo {
+    background: var(--todo-bg);
+    border-bottom: 1px dashed var(--todo-border);
+    padding: 0 0.2em;
+    border-radius: 3px;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.92em;
+    color: #8a6d1f;
+  }
+
+  .third-party {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.95rem;
+    border-top: 1px solid var(--line);
+    margin-top: 1.4rem;
+    padding-top: 1.2rem;
+  }
+  .third-party .tp-item { margin-bottom: 0.9rem; }
+  .third-party .tp-name { font-weight: 700; color: var(--ink); }
+  .third-party .tp-role { color: var(--muted); }
+
+  footer.pp-footer {
+    margin-top: 4rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--line);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.86rem;
+    color: var(--faint);
+  }
+
+  .backtop {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.8rem;
+    text-decoration: none;
+    color: var(--faint);
+    display: inline-block;
+    margin-top: 0.4rem;
+  }
+  .backtop:hover { color: var(--blue); }
+
+  :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 2px; }
+
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding: 3rem 1.2rem 4rem; }
+    nav.toc ol { columns: 1; }
+  }
+
+  @media print {
+    :root { --bg: #fff; }
+    body { font-size: 11pt; }
+    nav.toc, .backtop { display: none; }
+    .todo { background: none; color: #000; }
+    a { color: #000; text-decoration: underline; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+
+  <header class="masthead">
+    <p class="eyebrow">Privacy Policy</p>
+    <h1><span class="app">Ora</span>: Bible &amp; Prayer</h1>
+    <hr class="rule" />
+    <p class="dateline">
+      <strong>Effective date:</strong> July 4, 2026 &nbsp;·&nbsp;
+      <strong>Last updated:</strong> July 4, 2026
+    </p>
+    <p class="lede">
+      Ora is built to be a quiet, personal space for Scripture and prayer. This policy explains
+      what information the app handles, why, and the choices you have. In short: nearly everything
+      you do in Ora stays on your device, and we do not sell your data.
+    </p>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#who-we-are">Who we are</a></li>
+      <li><a href="#scope">Scope of this policy</a></li>
+      <li><a href="#on-device">Information stored on your device</a></li>
+      <li><a href="#subscriptions">Subscription &amp; purchase information</a></li>
+      <li><a href="#accounts">Accounts, sign-in &amp; cloud sync</a></li>
+      <li><a href="#diagnostics">Diagnostics &amp; app functioning</a></li>
+      <li><a href="#not-collect">What we do not collect</a></li>
+      <li><a href="#how-we-use">How we use information</a></li>
+      <li><a href="#sharing">How information is shared</a></li>
+      <li><a href="#retention">Data retention</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#your-rights">Your privacy rights</a></li>
+      <li><a href="#transfers">International data transfers</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <main>
+
+    <section id="who-we-are">
+      <h2 class="section-title"><span class="section-num">Section 01</span>Who we are</h2>
+      <p>
+        Ora: Bible &amp; Prayer (&ldquo;Ora,&rdquo; the &ldquo;App,&rdquo; &ldquo;we,&rdquo;
+        &ldquo;us,&rdquo; or &ldquo;our&rdquo;) is a Catholic Scripture and prayer companion for
+        iOS, published by Marcos Roberto Lemos Veloso, an individual developer located in
+        Brasília, CSG 3, Brazil.
+      </p>
+      <p>
+        For the purposes of applicable data-protection law, including Brazil's Lei Geral de Proteção
+        de Dados (LGPD), the European General Data Protection Regulation (GDPR), the UK GDPR, and the
+        California Consumer Privacy Act (CCPA/CPRA), we act as the controller of the limited personal
+        information described below. If you have any questions about this policy, you can reach us at
+        <a href="mailto:marcosvelosodev@gmail.com">marcosvelosodev@gmail.com</a>.
+      </p>
+    </section>
+
+    <section id="scope">
+      <h2 class="section-title"><span class="section-num">Section 02</span>Scope of this policy</h2>
+      <p>
+        This policy applies to the Ora mobile application and any related updates and features. It
+        does not apply to third-party services you may reach through the App (such as the Apple App
+        Store), which are governed by their own privacy policies.
+      </p>
+      <p>
+        Some features described here — in particular optional accounts and cloud sync
+        (<a href="#accounts">Section&nbsp;05</a>) — are being introduced as the App evolves. Where a
+        feature is not yet available in your version of the App, the related data handling does not
+        apply to you until you choose to use it.
+      </p>
+      <p>
+        Ora is currently offered to users in the United States, Canada, and the United Kingdom. This
+        policy applies to users in those markets and is written to meet applicable US state privacy
+        laws, Canada's PIPEDA, and the UK GDPR, regardless of where we as the developer are based.
+      </p>
+    </section>
+
+    <section id="on-device">
+      <h2 class="section-title"><span class="section-num">Section 03</span>Information stored on your device</h2>
+      <p>
+        Ora is designed to be <strong>local-first</strong>. The App bundles its Scripture and prayer
+        content offline and stores your activity in a private database on your device. Unless you
+        turn on an optional account (<a href="#accounts">Section&nbsp;05</a>), the information below
+        stays on your device and is <strong>not transmitted to us or to any server</strong>:
+      </p>
+      <ul>
+        <li>Your reading progress, reading-plan status, and streak history.</li>
+        <li>Bookmarks, favorite prayers, and saved or highlighted passages.</li>
+        <li>Your answers to the onboarding personalization questions (for example, your stated goals, habits, and time commitment), which are used only to tailor your experience within the App.</li>
+        <li>Verse of the Day state and any daily-verse content you choose to view or share.</li>
+        <li>App settings and preferences (such as translation choice, theme, reminders, and widget configuration).</li>
+      </ul>
+      <p>
+        Because this data lives on your device, it is included in your device's normal backups
+        (for example, iCloud or encrypted local backups) if you have those enabled, and it is
+        governed by Apple's handling of those backups. Deleting the App removes this on-device data
+        from your device.
+      </p>
+    </section>
+
+    <section id="subscriptions">
+      <h2 class="section-title"><span class="section-num">Section 04</span>Subscription &amp; purchase information</h2>
+      <p>
+        Ora offers an optional paid subscription (Ora Pro). Purchases are processed by
+        <strong>Apple</strong> through the App Store, and subscription status is managed with the
+        help of <strong>RevenueCat</strong>, our subscription-infrastructure provider. We use these
+        services to unlock features you've paid for, restore purchases across your devices, and
+        manage free trials and renewals.
+      </p>
+      <p>In connection with subscriptions, the following information is processed:</p>
+      <ul>
+        <li><strong>Purchase and subscription data</strong> — such as which product you purchased, purchase and renewal dates, trial and subscription status, and receipt/transaction identifiers.</li>
+        <li><strong>An app-generated user identifier</strong> — a pseudonymous ID used to associate a subscription with an installation or account, so entitlements can be restored.</li>
+        <li><strong>Limited device and technical data</strong> — such as platform, app version, country/region, and device type, which RevenueCat receives as part of processing purchases.</li>
+      </ul>
+      <div class="callout">
+        <p>
+          <strong>We never see or store your payment details.</strong> Your card, billing address,
+          and Apple ID credentials are handled entirely by Apple. We receive only confirmation of
+          your subscription status, not your payment information.
+        </p>
+      </div>
+    </section>
+
+    <section id="accounts">
+      <h2 class="section-title"><span class="section-num">Section 05</span>Accounts, sign-in &amp; cloud sync</h2>
+      <p>
+        To let you back up your progress and sync it across devices, Ora is introducing an optional
+        account. You can create one using <strong>Google</strong> or <strong>Sign in with
+        Apple</strong>. When you choose to create an account or sign in, we (using our backend
+        provider, <strong>Supabase</strong>, together with the sign-in provider you select) process:
+      </p>
+      <ul>
+        <li><strong>Account credentials</strong> — you can sign in with <strong>Google</strong> or with <strong>Sign in with Apple</strong>. In each case we receive a unique account identifier and an authentication token, along with your email address and, where provided, your name. If you use Sign in with Apple and choose to hide your email, Apple gives us a private relay address instead of your real one.</li>
+        <li><strong>Synced app data</strong> — the reading, streak, prayer, and preference data described in <a href="#on-device">Section&nbsp;03</a>, so it can be securely stored and restored on your other devices.</li>
+      </ul>
+      <p>
+        Creating an account is optional. If you do not sign in, Ora continues to work as a
+        local-only app and none of the above is collected. If you create an account and later delete
+        it, we delete the associated account data as described in
+        <a href="#retention">Section&nbsp;10</a>.
+      </p>
+    </section>
+
+    <section id="diagnostics">
+      <h2 class="section-title"><span class="section-num">Section 06</span>Diagnostics &amp; app functioning</h2>
+      <p>
+        If you have enabled sharing of diagnostics with developers at the operating-system level,
+        Apple may provide us with aggregated crash and performance reports to help us fix problems
+        and improve stability. This data is provided by Apple in accordance with your device settings
+        and does not identify you to us.
+      </p>
+      <h3>Usage analytics</h3>
+      <p>
+        As the App evolves, we are introducing <strong>product analytics</strong> to understand how
+        features are used and where the experience can be improved. When enabled, this collects
+        limited usage and technical data — such as which screens and features are opened, in-app
+        events (for example, completing a reading or starting a plan), session information, app
+        version, and general device type. This data is used only to improve Ora and is not used for
+        advertising.
+      </p>
+      <p>
+        We process this through a third-party analytics provider,
+        <span class="todo">[analytics provider name — e.g., PostHog, Firebase, or Amplitude — add
+        once selected]</span>, and will list it in <a href="#sharing">Section&nbsp;09</a>. Where
+        required, we ask for your consent before enabling analytics, and you can opt out at any time
+        in the App's settings.
+      </p>
+    </section>
+
+    <section id="not-collect">
+      <h2 class="section-title"><span class="section-num">Section 07</span>What we do not collect</h2>
+      <p>To be clear about our boundaries:</p>
+      <ul>
+        <li>We do <strong>not</strong> sell or rent your personal information to anyone.</li>
+        <li>We do <strong>not</strong> use advertising networks, and Ora contains <strong>no third-party advertising trackers</strong>.</li>
+        <li>We do <strong>not</strong> build advertising or marketing profiles from your Scripture reading or prayer activity.</li>
+        <li>We do <strong>not</strong> collect your contacts, photos, precise location, or microphone data.</li>
+      </ul>
+      <p>
+        Your reading and prayer life inside Ora is treated as private. Where it stays on your device,
+        we cannot see it; where you choose to sync it (<a href="#accounts">Section&nbsp;05</a>), it
+        is used only to provide the service to you.
+      </p>
+    </section>
+
+    <section id="how-we-use">
+      <h2 class="section-title"><span class="section-num">Section 08</span>How we use information</h2>
+      <p>We use the limited information described above to:</p>
+      <ul>
+        <li>Provide the App's core features — Scripture reading, reading plans, streaks, the prayer library, and the Verse of the Day.</li>
+        <li>Personalize your experience based on your onboarding responses and in-app activity.</li>
+        <li>Process and restore subscriptions and manage free trials and renewals.</li>
+        <li>Where you use an account, back up and sync your data across your devices.</li>
+        <li>Maintain the security, stability, and performance of the App.</li>
+        <li>Comply with legal obligations and enforce our terms.</li>
+      </ul>
+      <p>
+        <strong>Legal bases (UK GDPR / LGPD).</strong> Where these laws apply — the UK GDPR because
+        Ora is offered to users in the UK, and Brazil's LGPD because we as the controller are based
+        in Brazil — we rely on the performance of our contract with you (to deliver the App and
+        subscriptions you request), your consent (for optional features such as accounts), and our
+        legitimate interests (to keep the App secure and working well). You can withdraw consent for
+        optional features at any time by turning them off or contacting us.
+      </p>
+    </section>
+
+    <section id="sharing">
+      <h2 class="section-title"><span class="section-num">Section 09</span>How information is shared</h2>
+      <p>
+        We share information only with the service providers needed to run the App, and only for the
+        purposes described in this policy. These providers process data on our behalf under their own
+        privacy and security commitments:
+      </p>
+      <div class="third-party">
+        <div class="tp-item">
+          <span class="tp-name">Apple</span> —
+          <span class="tp-role">App distribution, in-app purchases, and (if enabled) diagnostics.</span>
+          <br /><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>
+        </div>
+        <div class="tp-item">
+          <span class="tp-name">RevenueCat</span> —
+          <span class="tp-role">Subscription management and entitlement processing.</span>
+          <br /><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>
+        </div>
+        <div class="tp-item">
+          <span class="tp-name">Supabase</span> —
+          <span class="tp-role">Account authentication and cloud storage/sync (when you use an account).</span>
+          <br /><a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a>
+        </div>
+        <div class="tp-item">
+          <span class="tp-name">Google</span> —
+          <span class="tp-role">Identity provider, if you choose to sign in with Google.</span>
+          <br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+        </div>
+        <div class="tp-item">
+          <span class="tp-name"><span class="todo">[Analytics provider]</span></span> —
+          <span class="tp-role">Product analytics to help us improve the App (see Section&nbsp;06). Add the provider and link once selected.</span>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;">
+        We may also disclose information if required by law, to protect our rights or the safety of
+        users, or as part of a business transfer (such as a merger or acquisition), in which case we
+        will require the recipient to honor this policy.
+      </p>
+    </section>
+
+    <section id="retention">
+      <h2 class="section-title"><span class="section-num">Section 10</span>Data retention</h2>
+      <p>
+        On-device data remains on your device until you delete it or remove the App. Subscription
+        records are retained for as long as needed to provide the service, restore purchases, and
+        meet tax, accounting, and legal requirements. If you create an account, we retain your
+        account data while your account is active; when you delete your account, we delete or
+        anonymize the associated data within a reasonable period, except where we are required to
+        retain certain records by law.
+      </p>
+    </section>
+
+    <section id="security">
+      <h2 class="section-title"><span class="section-num">Section 11</span>Security</h2>
+      <p>
+        We use reasonable technical and organizational measures to protect information, including
+        encryption in transit for any data sent to our providers and the security controls offered by
+        Apple, RevenueCat, and Supabase. No method of transmission or storage is completely secure,
+        so while we work to protect your information, we cannot guarantee absolute security.
+      </p>
+    </section>
+
+    <section id="children">
+      <h2 class="section-title"><span class="section-num">Section 12</span>Children's privacy</h2>
+      <p>
+        Ora is intended for a general audience and is not directed to children under the age of 13.
+        We do not knowingly collect personal information from children under that age. If you believe
+        a child has provided us with personal information, please contact us and we will take
+        appropriate steps to delete it.
+      </p>
+    </section>
+
+    <section id="your-rights">
+      <h2 class="section-title"><span class="section-num">Section 13</span>Your privacy rights</h2>
+      <p>
+        Depending on where you live, you may have rights over your personal information, including
+        the right to access, correct, delete, or receive a copy of it, to object to or restrict
+        certain processing, and to withdraw consent. This includes rights available under US state
+        privacy laws (such as the CCPA/CPRA in California and similar laws in other states), Canada's
+        PIPEDA, the UK GDPR, and Brazil's LGPD. Depending on the law that applies to you, you may also
+        have the right to lodge a complaint with a supervisory authority — such as the UK's ICO,
+        Canada's Office of the Privacy Commissioner, or Brazil's ANPD.
+      </p>
+      <p>
+        Because most of your data stays on your device, you can exercise many of these rights directly
+        — by editing your preferences, clearing data in the App, or deleting the App. For data tied to
+        a subscription or account, contact us at
+        <a href="mailto:marcosvelosodev@gmail.com">marcosvelosodev@gmail.com</a>
+        and we will respond as required by applicable law. We will not discriminate against you for
+        exercising your rights.
+      </p>
+    </section>
+
+    <section id="transfers">
+      <h2 class="section-title"><span class="section-num">Section 14</span>International data transfers</h2>
+      <p>
+        We are based in Brazil, and our service providers may process data in other countries,
+        including the United States and the European Union. Where personal information is transferred
+        across borders, we rely on the safeguards offered by those providers and on legally recognized
+        transfer mechanisms, such as standard contractual clauses, to protect your information.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2 class="section-title"><span class="section-num">Section 15</span>Changes to this policy</h2>
+      <p>
+        We may update this policy from time to time — for example, when we add features such as
+        accounts and cloud sync. When we do, we will revise the &ldquo;Last updated&rdquo; date at the
+        top of this page, and, for significant changes, we will provide a more prominent notice within
+        the App. We encourage you to review this policy periodically.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title"><span class="section-num">Section 16</span>Contact us</h2>
+      <p>
+        If you have questions, requests, or concerns about this policy or your information, please
+        contact us:
+      </p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:marcosvelosodev@gmail.com">marcosvelosodev@gmail.com</a></li>
+        <li><strong>Publisher:</strong> Marcos Roberto Lemos Veloso</li>
+        <li><strong>Address:</strong> Brasília, CSG 3, Brazil</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="pp-footer">
+    <p>© <span id="year">2026</span> Marcos Roberto Lemos Veloso. Ora: Bible &amp; Prayer. All rights reserved.</p>
+    <a class="backtop" href="#top">↑ Back to top</a>
+  </footer>
+
+</div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
